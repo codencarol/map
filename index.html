@@ -3,24 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Daily Planner PWA</title>
-<link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="style.css">
+<title>Daily Planner</title>
+
+<link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
-<h1>Daily Planner</h1>
+<div class="container">
 
-<input type="text" id="taskInput" placeholder="Enter Task">
+<h1>🗓 Daily Planner</h1>
+
+<div class="task-box">
+<input type="text" id="taskInput" placeholder="Enter task">
 <button onclick="addTask()">Add Task</button>
+</div>
+
+<div class="task-section">
+<h2>Today's Tasks</h2>
 
 <ul id="taskList"></ul>
+</div>
 
-<script src="app.js"></script>
+</div>
+
+<script src="./app.js"></script>
 
 <script>
 if('serviceWorker' in navigator){
- navigator.serviceWorker.register('service-worker.js');
+navigator.serviceWorker.register('./service-worker.js');
 }
 </script>
 
